@@ -1,0 +1,10 @@
+html {
+    background-color: #0f7629;
+    margin: 0;
+    padding: 0;
+}
+
+.baraja{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
