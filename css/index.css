@@ -4,23 +4,62 @@ html {
     padding: 0;
 }
 
+.main {
+    width: 90vw; 
+    max-width: 1200px; 
+    margin: 5vw auto; 
+    border: 0.2vw dashed goldenrod;
+    padding: 10px;
+    padding-left: 15px;
+    box-sizing: border-box; 
+}
+
 .baraja {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-
+    gap: 10px; 
+    justify-items: center; 
+    align-items: center; 
+    perspective: 1000px;
 }
-
 img{
     max-width:100px;
 }
 
-img:hover{
+div.carta {
+    width: 100%; 
+    max-width: 120px; 
+    aspect-ratio: 3 / 4; 
+    margin: 0;
+    padding: 0;
+    transition: transform 2s ease;
+    transform-style: preserve-3d;
+}
+
+.carta:hover{
     transition: all 0.3s ease;
-    transform: translateY(-5px);
+    transform: rotateY(22.5deg);
+    transition-duration: 1s;
     cursor: pointer;
 }
 
-img.active{
-    transition: all 1s ease;
-    transform:rotate3d(0, 1, 0, 180deg);
+.carta:active {
+    transition: all 0.5s ease;
+    transform: rotateY(160deg);
+    transition-duration: 1s;
+}
+
+h1{
+    text-align: center;
+    color: goldenrod;
+    animation: pulse 1s infinite;
+    position: fixed; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    padding: 20px 40px; 
+    border-radius: 10px; 
+    font-size: 2rem; 
+    text-align: center; 
+    z-index: 1000; 
 }
